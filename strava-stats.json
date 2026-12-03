@@ -96,13 +96,13 @@
   "athlete_id": 11045355,
   "biggest_climb_elevation_gain": 904,
   "biggest_ride_distance": 370.85,
-  "fetched_at": "2026-12-02T02:39:55.8570506\u002B00:00",
+  "fetched_at": "2026-12-03T07:29:18.8678822\u002B00:00",
   "recent_ride_totals": {
-    "count": 7,
-    "distance": 299.5,
-    "moving_time": 46516,
-    "elapsed_time": 88946,
-    "elevation_gain": 2352,
+    "count": 6,
+    "distance": 250.14,
+    "moving_time": 40231,
+    "elapsed_time": 81299,
+    "elevation_gain": 2012,
     "achievement_count": 0
   },
   "weekly_ride_hours": [
