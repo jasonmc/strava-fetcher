@@ -1,10 +1,10 @@
 {
   "all_ride_totals": {
-    "count": 2700,
-    "distance": 102816.78,
-    "moving_time": 17041412,
-    "elapsed_time": 28674803,
-    "elevation_gain": 890119.3,
+    "count": 2702,
+    "distance": 102871.83,
+    "moving_time": 17051033,
+    "elapsed_time": 28688192,
+    "elevation_gain": 890505.3,
     "achievement_count": null
   },
   "annual_ride_totals": [
@@ -86,24 +86,24 @@
       "year": 2025
     },
     {
-      "elevation": 92559.1,
-      "hours": 437.9,
-      "kilometers": 10043.46,
-      "rides": 207,
+      "elevation": 92945.1,
+      "hours": 440.57,
+      "kilometers": 10098.5,
+      "rides": 209,
       "year": 2026
     }
   ],
   "athlete_id": 11045355,
   "biggest_climb_elevation_gain": 904,
   "biggest_ride_distance": 370.85,
-  "fetched_at": "2026-12-07T19:42:05.7269686\u002B00:00",
+  "fetched_at": "2026-12-13T21:43:58.5826041\u002B00:00",
   "recent_ride_totals": {
-    "count": 10,
-    "distance": 384.18,
-    "moving_time": 67675,
-    "elapsed_time": 128768,
-    "elevation_gain": 3955,
-    "achievement_count": 21
+    "count": 11,
+    "distance": 394.83,
+    "moving_time": 70108,
+    "elapsed_time": 131369,
+    "elevation_gain": 4030,
+    "achievement_count": 23
   },
   "weekly_ride_hours": [
     {
@@ -2035,8 +2035,12 @@
       "week_start": "2026-11-23"
     },
     {
-      "hours": 8.01,
+      "hours": 8.69,
       "week_start": "2026-11-30"
+    },
+    {
+      "hours": 2,
+      "week_start": "2026-12-07"
     }
   ],
   "weekly_ride_kilometers": [
@@ -3969,16 +3973,20 @@
       "week_start": "2026-11-23"
     },
     {
-      "kilometers": 141.55,
+      "kilometers": 152.21,
       "week_start": "2026-11-30"
+    },
+    {
+      "kilometers": 44.39,
+      "week_start": "2026-12-07"
     }
   ],
   "ytd_ride_totals": {
-    "count": 207,
-    "distance": 10043.45,
-    "moving_time": 1576434,
-    "elapsed_time": 2512201,
-    "elevation_gain": 92559.1,
+    "count": 209,
+    "distance": 10098.5,
+    "moving_time": 1586055,
+    "elapsed_time": 2525590,
+    "elevation_gain": 92945.1,
     "achievement_count": null
   }
 }
