@@ -1,10 +1,10 @@
 {
   "all_ride_totals": {
-    "count": 2702,
-    "distance": 102871.83,
-    "moving_time": 17051033,
-    "elapsed_time": 28688192,
-    "elevation_gain": 890505.3,
+    "count": 2704,
+    "distance": 102879.09,
+    "moving_time": 17052616,
+    "elapsed_time": 28691604,
+    "elevation_gain": 890545.3,
     "achievement_count": null
   },
   "annual_ride_totals": [
@@ -86,23 +86,23 @@
       "year": 2025
     },
     {
-      "elevation": 92945.1,
-      "hours": 440.57,
-      "kilometers": 10098.5,
-      "rides": 209,
+      "elevation": 92985.1,
+      "hours": 441.01,
+      "kilometers": 10105.76,
+      "rides": 211,
       "year": 2026
     }
   ],
   "athlete_id": 11045355,
   "biggest_climb_elevation_gain": 904,
   "biggest_ride_distance": 370.85,
-  "fetched_at": "2026-12-22T14:08:32.7262698\u002B00:00",
+  "fetched_at": "2026-12-24T13:59:07.1143132\u002B00:00",
   "recent_ride_totals": {
-    "count": 7,
-    "distance": 239.61,
-    "moving_time": 44439,
-    "elapsed_time": 72762,
-    "elevation_gain": 2673,
+    "count": 9,
+    "distance": 246.87,
+    "moving_time": 46022,
+    "elapsed_time": 76174,
+    "elevation_gain": 2713,
     "achievement_count": 23
   },
   "weekly_ride_hours": [
@@ -2041,6 +2041,10 @@
     {
       "hours": 2,
       "week_start": "2026-12-07"
+    },
+    {
+      "hours": 0.44,
+      "week_start": "2026-12-21"
     }
   ],
   "weekly_ride_kilometers": [
@@ -3979,14 +3983,18 @@
     {
       "kilometers": 44.39,
       "week_start": "2026-12-07"
+    },
+    {
+      "kilometers": 7.26,
+      "week_start": "2026-12-21"
     }
   ],
   "ytd_ride_totals": {
-    "count": 209,
-    "distance": 10098.5,
-    "moving_time": 1586055,
-    "elapsed_time": 2525590,
-    "elevation_gain": 92945.1,
+    "count": 211,
+    "distance": 10105.75,
+    "moving_time": 1587638,
+    "elapsed_time": 2529002,
+    "elevation_gain": 92985.1,
     "achievement_count": null
   }
 }
